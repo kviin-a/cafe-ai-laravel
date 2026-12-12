@@ -1,0 +1,20 @@
+*
+!.gitignore
+# Data sensitif
+.env
+
+# Dependensi
+node_modules/
+vendor/
+
+# Hasil compile & build (Java, dll)
+*.class
+bin/
+build/
+target/
+
+# Pengaturan IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
